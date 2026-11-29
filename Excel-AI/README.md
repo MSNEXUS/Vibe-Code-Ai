@@ -22,6 +22,8 @@ This section is an original, source-attributed learning and implementation libra
 - [Formula and report example catalogue](SOURCE-CATALOG.md)
 - [Expanded 9-page / 7-page collection index](COLLECTION-INDEX.md)
 - [Selected source-article formula and analysis notes](SOURCE-ARTICLE-NOTES.md)
+- [Extended formula reference](EXTENDED-FORMULA-REFERENCE.md)
+- [Analysis methods catalogue](ANALYSIS-METHODS-CATALOGUE.md)
 - [Source and coverage notes](SOURCES-AND-COVERAGE.md)
 
 ## Formula conventions
