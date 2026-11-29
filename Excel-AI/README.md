@@ -21,6 +21,7 @@ This section is an original, source-attributed learning and implementation libra
 - [Excel AI Architecture](ARCHITECTURE.md)
 - [Formula and report example catalogue](SOURCE-CATALOG.md)
 - [Expanded 9-page / 7-page collection index](COLLECTION-INDEX.md)
+- [Selected source-article formula and analysis notes](SOURCE-ARTICLE-NOTES.md)
 - [Source and coverage notes](SOURCES-AND-COVERAGE.md)
 
 ## Formula conventions
