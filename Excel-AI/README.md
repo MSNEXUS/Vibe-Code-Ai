@@ -24,6 +24,9 @@ This section is an original, source-attributed learning and implementation libra
 - [Selected source-article formula and analysis notes](SOURCE-ARTICLE-NOTES.md)
 - [Extended formula reference](EXTENDED-FORMULA-REFERENCE.md)
 - [Analysis methods catalogue](ANALYSIS-METHODS-CATALOGUE.md)
+- [Dashboard and workbook template gallery](DASHBOARD-TEMPLATES-GALLERY.md)
+- [Charts and visualisation playbook](CHARTS-AND-VISUALIZATION-PLAYBOOK.md)
+- [Four-collection research map](RESEARCH-MAP.md)
 - [Source and coverage notes](SOURCES-AND-COVERAGE.md)
 
 ## Formula conventions
