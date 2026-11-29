@@ -63,3 +63,16 @@ Before adding any workbook, screenshot or substantial excerpt, check the source'
 3. Download selected public templates only for local analysis where terms allow.
 4. Document workbook structure, formulas, named ranges, queries, macros and licence.
 5. Build independent synthetic workbooks to demonstrate useful methods.
+
+
+## Expanded scope: Templates and Data Charts
+
+The user expanded the source scope to include:
+- Templates (7 pages): https://exceltable.com/en/templates/
+- Data Charts (10 pages): https://exceltable.com/data-charts/
+
+The current page-by-page retrieval status and remaining limitations are tracked in [RESEARCH-MAP.md](RESEARCH-MAP.md). Original template specifications and chart design patterns are documented in:
+- [DASHBOARD-TEMPLATES-GALLERY.md](DASHBOARD-TEMPLATES-GALLERY.md)
+- [CHARTS-AND-VISUALIZATION-PLAYBOOK.md](CHARTS-AND-VISUALIZATION-PLAYBOOK.md)
+
+These documents are original summaries and implementation recipes; they do not reproduce the third-party source workbook files or visual assets.
