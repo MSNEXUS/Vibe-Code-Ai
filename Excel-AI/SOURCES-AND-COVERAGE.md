@@ -1,50 +1,65 @@
 # Sources, Coverage and Attribution
 
 ## Primary source
-
 ExcelTable.com — https://exceltable.com/
 
 Requested collections:
 - Excel Formula Examples (9 pages): https://exceltable.com/formula-example/
 - Analyses & Reports (7 pages): https://exceltable.com/en/analyses-reports/
+- Public sitemap: https://exceltable.com/en/sitemap/
 
-## What was reviewed for this initial repository addition
+## What has been reviewed
 
-- Formula Examples landing page and visible first-page article list.
-- Formula Examples page 7 and page 8 where page content was accessible.
-- Analyses & Reports sitemap/section references.
-- Analyses & Reports pages 2, 3, 5, 6 and 7 where search/index content was available.
-- Related source descriptions surfaced in public search results.
+### Collection pages and sitemap
+- Formula Examples collection landing page: inspected; the page lists its nine-page pagination.
+- Formula Examples page 8: inspected directly.
+- Public sitemap: inspected and used to collect a wider index of Formula Examples and Analyses & Reports topics.
+- Analyses & Reports collection landing page: attempted, but reader fetch returned HTTP 406.
+
+### Individual Formula Examples articles inspected
+- Exponential Moving Average: https://exceltable.com/formula-example/exponential-moving-average-calculation-in-excel
+- INDEX: https://exceltable.com/formula-example/index-function-and-examples-of-its-use
+- MID/FIND: https://exceltable.com/formula-example/how-to-extract-part-of-text
+- FORECAST: https://exceltable.com/formula-example/forecast-function-for-predictions
+- PMT: https://exceltable.com/formula-example/pmt-function-for-calculating-annuity-loan-payments
+- VLOOKUP: https://exceltable.com/formula-example/how-to-solve-business-tasks-using-vlookup-function
+
+### Individual Analyses & Reports articles inspected
+- ABC/XYZ analysis: https://exceltable.com/en/analyses-reports/abc-xyz-analysis-in-excel
+- KPI calculation: https://exceltable.com/en/analyses-reports/calculation-kpi-in-excel
+- Absolute liquidity: https://exceltable.com/en/analyses-reports/how-to-calculate-absolute-liquidity-ratio
+- True total cost of credit: https://exceltable.com/en/analyses-reports/how-to-calculate-true-total-cost-of-credit
+- Factor and variance analysis: https://exceltable.com/en/analyses-reports/factor-variance-analysis
 
 ## Coverage status
 
-| Collection | Requested pages | Initial review |
+| Collection | Stated page count | Current coverage |
 |---|---:|---|
-| Formula Examples | 9 | Page 1 and accessible portions of pages 7-8; page-level crawl incomplete |
-| Analyses & Reports | 7 | Sitemap and indexed content from several pages; page-level crawl incomplete |
+| Formula Examples | 9 | Landing-page pagination and page 8 directly inspected; broad subject inventory from sitemap; 6 individual articles inspected |
+| Analyses & Reports | 7 | Collection fetch blocked with HTTP 406; broad subject inventory from sitemap; 5 individual articles inspected |
 
-Some pages did not return full article content to the web reader (cache misses or HTTP 406). This repository therefore does not claim a complete extraction of every one of the 16 pages or all linked downloads.
+The repository does not claim all 16 pagination pages were retrieved or all downloads were inspected. Sitemap coverage is not the same as a full page-by-page crawl. Additional pages/articles should be added as they become accessible and individually inspected.
 
 ## Copyright and reuse
 
-This repository provides:
-- Original explanations.
-- Independently written formula examples.
-- New illustrative formulas and synthetic examples.
-- High-level topic summaries with source links.
+This repository includes:
+- Original explanations and examples.
+- Independently written formula patterns.
+- Synthetic examples and implementation recommendations.
+- Concise topic/article-title indexes with source links.
 
 It does not include:
-- Verbatim copies of articles.
-- Reproductions of proprietary screenshots.
+- Verbatim article bodies.
+- Reproductions of source screenshots or illustrations.
 - Copies of downloaded workbooks/templates.
-- Bulk scraping of site content or assets.
+- Bulk copies of source HTML or assets.
 
-Before including any source workbook, screenshot or long excerpt, check its licence and permission terms. Prefer linking to the original download page.
+Before adding any workbook, screenshot or substantial excerpt, check the source's licence and obtain permission where required. Prefer linking to the original source.
 
-## Suggested follow-up to complete the catalogue
+## Suggested follow-up
 
-1. Review each remaining pagination page and record every article title/link.
-2. Visit high-value individual articles for formula semantics and edge cases.
-3. Obtain downloadable workbooks only through their public links, and inspect them locally.
-4. Record file author, licence, formula map, sheet structure and dependencies.
-5. Create independent synthetic workbook examples that demonstrate the same general techniques.
+1. Inspect remaining Formula Examples pagination pages where accessible.
+2. Inspect remaining Analyses & Reports articles individually.
+3. Download selected public templates only for local analysis where terms allow.
+4. Document workbook structure, formulas, named ranges, queries, macros and licence.
+5. Build independent synthetic workbooks to demonstrate useful methods.
